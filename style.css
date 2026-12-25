@@ -1,0 +1,651 @@
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    background: #f7f0e8;
+    color: #554354;
+    font-family: "DM Sans", sans-serif;
+    line-height: 1.7;
+    background-image: radial-gradient(#d9c9b8 0.65px, transparent 0.65px);
+    background-size: 15px 15px;
+}
+
+.top-tape {
+    height: 9px;
+    background: repeating-linear-gradient(
+        135deg,
+        #e7b7c8 0 12px,
+        #f6dce5 12px 24px
+    );
+}
+
+.nav {
+    height: 70px;
+    padding: 0 7%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: #fffaf3ed;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid #e9d9ca;
+}
+
+.brand {
+    font: 600 22px "Caveat", cursive;
+    color: #a65d7e;
+    text-decoration: none;
+}
+
+.navlinks {
+    display: flex;
+    gap: 25px;
+}
+
+.navlinks a {
+    font-size: 12px;
+    color: #785e6d;
+    text-decoration: none;
+}
+
+.navlinks a:hover {
+    color: #b65f86;
+}
+
+.paper {
+    background: #fffaf3;
+    box-shadow: 0 8px 25px #6f4b3212;
+}
+
+/* HERO SECTION */
+
+.hero {
+    max-width: 1050px;
+    min-height: 600px;
+    margin: 55px auto 75px;
+    padding: 100px 22px 80px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    border: 1px solid #e9d9c9;
+    transform: rotate(-.4deg);
+    background-image: linear-gradient(#f1e5d8 1px, transparent 1px);
+    background-size: 100% 31px;
+}
+
+.eyebrow {
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    font-size: 10px;
+    font-weight: 700;
+    color: #ad7189;
+}
+
+.hero h1 {
+    font: 600 clamp(48px, 8vw, 78px)/1.05 "Playfair Display", serif;
+    color: #694b60;
+    margin: 18px 0;
+}
+
+.hero h1 span {
+    color: #bd7393;
+    font-style: italic;
+}
+
+.hero h1 em {
+    font: 600 clamp(28px, 4vw, 40px) "Caveat", cursive;
+    color: #9d7790;
+}
+
+.hero-copy {
+    max-width: 560px;
+    color: #866e7c;
+    font-size: 16px;
+    margin: 16px 0 25px;
+}
+
+.button {
+    display: inline-block;
+    border: 0;
+    border-radius: 5px;
+    padding: 13px 24px;
+    background: #b96e8e;
+    color: white;
+    text-decoration: none;
+    font: 600 14px "DM Sans", sans-serif;
+    cursor: pointer;
+    box-shadow: 3px 4px 0 #8f5874;
+    transition: .2s;
+}
+
+.button:hover {
+    transform: translate(-2px, -2px);
+    box-shadow: 5px 6px 0 #8f5874;
+}
+
+.hand-note {
+    font: 600 23px "Caveat", cursive;
+    color: #a36583;
+    margin-top: 25px;
+}
+
+.sticker {
+    position: absolute;
+    font: 600 18px "Caveat", cursive;
+    display: grid;
+    place-items: center;
+    text-align: center;
+    box-shadow: 2px 4px 8px #6b4b371a;
+}
+
+.sticker-star {
+    right: 10%;
+    top: 13%;
+    width: 82px;
+    height: 82px;
+    background: #f7e7a8;
+    clip-path: polygon(
+        50% 0, 61% 34%, 98% 20%, 75% 52%,
+        100% 80%, 63% 72%, 50% 100%, 37% 72%,
+        0 80%, 25% 52%, 2% 20%, 39% 34%
+    );
+    transform: rotate(9deg);
+}
+
+.sticker-flower {
+    left: 10%;
+    bottom: 15%;
+    font-size: 70px;
+    color: #d18ca6;
+    transform: rotate(-13deg);
+}
+
+.doodle-heart {
+    position: absolute;
+    right: 14%;
+    bottom: 15%;
+    font-size: 48px;
+    color: #d58ba8;
+    transform: rotate(15deg);
+}
+
+/* COMMON SECTIONS */
+
+.section {
+    padding: 75px 7%;
+    max-width: 1160px;
+    margin: auto;
+}
+
+.section-heading {
+    text-align: center;
+    max-width: 680px;
+    margin: 0 auto 42px;
+}
+
+.section-heading h2,
+.boost-paper h2,
+.finale h2 {
+    font: 600 clamp(32px, 4vw, 45px)/1.2 "Playfair Display", serif;
+    color: #684b60;
+    margin: 10px 0;
+}
+
+.section-heading > p:last-child {
+    color: #8c7481;
+}
+
+/* ACHIEVEMENT CARDS */
+
+.scrap-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 24px;
+    align-items: center;
+}
+
+.scrap-card {
+    min-height: 245px;
+    padding: 25px 18px;
+    position: relative;
+    border: 1px solid #e6d5c7;
+    box-shadow: 3px 7px 14px #61472b18;
+    text-align: center;
+}
+
+.scrap-card h3 {
+    font: 600 21px "Playfair Display", serif;
+    color: #77546a;
+    margin: 10px 0;
+}
+
+.scrap-card p {
+    font-size: 13px;
+    color: #806d78;
+}
+
+.scrap-card small {
+    font: 600 19px "Caveat", cursive;
+    color: #a66c86;
+}
+
+/* SMALLER ACHIEVEMENT IMAGES */
+
+.scrap-image {
+    width: 100%;
+    height: 120px;
+    object-fit: contain;
+    background: #fff;
+    border: 5px solid white;
+    box-shadow: 2px 4px 10px #00000020;
+    margin-bottom: 10px;
+    border-radius: 5px;
+    display: block;
+}
+
+.pink {
+    background: #f9e3eb;
+}
+
+.yellow {
+    background: #fff1c9;
+}
+
+.lavender {
+    background: #eee7f7;
+}
+
+.mint {
+    background: #e5f0e7;
+}
+
+.rotate-left {
+    transform: rotate(-2deg);
+}
+
+.rotate-right {
+    transform: rotate(2deg);
+}
+
+.tape {
+    position: absolute;
+    top: -12px;
+    left: 38%;
+    width: 65px;
+    height: 22px;
+    background: #e5c5b9aa;
+    transform: rotate(-4deg);
+}
+
+.sticker-icon {
+    font-size: 30px;
+}
+
+.edit-hint {
+    text-align: center;
+    font-size: 12px;
+    color: #9b8290;
+    margin-top: 28px;
+}
+
+/* QUOTE SECTION */
+
+.quote-page {
+    max-width: 100%;
+    margin: 25px 0;
+    padding: 70px 20px;
+    text-align: center;
+    background: #f1e4ed;
+    border-top: 1px dashed #d4b6c7;
+    border-bottom: 1px dashed #d4b6c7;
+    position: relative;
+}
+
+.quote-mark {
+    font: 80px "Playfair Display", serif;
+    color: #c187a1;
+    line-height: .7;
+}
+
+.quote-page p {
+    font: italic 34px/1.35 "Playfair Display", serif;
+    color: #80566e;
+    margin: 12px 0;
+}
+
+.quote-page .hand-note {
+    margin-top: 10px;
+}
+
+.doodle {
+    display: block;
+    color: #c58ca5;
+    letter-spacing: 8px;
+    margin-top: 15px;
+}
+
+/* OPEN WHEN SECTION */
+
+.envelope-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+}
+
+.envelope {
+    border: 1px solid #e5d4c8;
+    background: #fffaf3;
+    padding: 23px 15px;
+    min-height: 155px;
+    cursor: pointer;
+    color: #74566a;
+    box-shadow: 3px 5px 0 #e6d7ca;
+    transition: .2s;
+}
+
+.envelope:hover,
+.envelope.active {
+    transform: translateY(-4px) rotate(-1deg);
+    background: #fae8ef;
+    border-color: #dcb4c6;
+}
+
+.envelope span {
+    display: block;
+    font-size: 28px;
+    color: #bd7896;
+}
+
+.envelope b {
+    display: block;
+    font: 600 19px "Playfair Display", serif;
+    margin: 8px 0;
+}
+
+.envelope small {
+    font: 18px "Caveat", cursive;
+    color: #a77990;
+}
+
+.message-box {
+    max-width: 790px;
+    min-height: 115px;
+    margin: 30px auto 0;
+    padding: 28px;
+    background: #fffaf3;
+    border: 1px dashed #d6b7c6;
+    box-shadow: 4px 6px 0 #e9dce0;
+    text-align: center;
+    display: grid;
+    place-items: center;
+    color: #805a70;
+    font: 22px/1.5 "Caveat", cursive;
+}
+
+/* CONFIDENCE BOOSTER */
+
+.boost-section {
+    padding-top: 25px;
+}
+
+.boost-paper {
+    position: relative;
+    max-width: 800px;
+    margin: auto;
+    padding: 55px 25px;
+    text-align: center;
+    background: #fff1c9;
+    border: 1px solid #e7d8b5;
+    box-shadow: 5px 7px 0 #e5d7c4;
+    transform: rotate(.5deg);
+}
+
+.boost-paper > p:not(.eyebrow) {
+    font: 26px "Caveat", cursive;
+    color: #805d6e;
+    max-width: 550px;
+    margin: 18px auto 25px;
+}
+
+.sticker-sun {
+    right: 9%;
+    top: 9%;
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    background: #f5d985;
+    color: #9c7952;
+    font-size: 30px;
+}
+
+/* PERSONAL LETTER */
+
+.letter-section {
+    padding-top: 55px;
+    padding-bottom: 100px;
+}
+
+.letter-paper {
+    max-width: 770px;
+    margin: auto;
+    padding: 48px 55px;
+    background: #fffdf8;
+    border: 1px solid #e6d8ca;
+    box-shadow: 5px 8px 0 #e5d7c9;
+    position: relative;
+    background-image: linear-gradient(#eee5db 1px, transparent 1px);
+    background-size: 100% 34px;
+}
+
+.letter-top {
+    text-align: center;
+    color: #b16f8c;
+    letter-spacing: 1px;
+    font: 19px "Caveat", cursive;
+}
+
+.letter-paper h2 {
+    font: 600 35px "Playfair Display", serif;
+    color: #79546b;
+}
+
+.letter-paper p {
+    color: #755f6d;
+    font-size: 14px;
+    line-height: 2;
+}
+
+.signature {
+    font: italic 18px "Playfair Display", serif;
+}
+
+.signature span {
+    font: 26px "Caveat", cursive;
+    color: #b5658b;
+}
+
+.letter-stamp {
+    position: absolute;
+    right: 32px;
+    bottom: 32px;
+    border: 2px dashed #c47d9c;
+    border-radius: 50%;
+    width: 72px;
+    height: 72px;
+    display: grid;
+    place-items: center;
+    text-align: center;
+    color: #b5658b;
+    font: 700 12px "DM Sans", sans-serif;
+    transform: rotate(12deg);
+}
+
+/* FINAL SECTION */
+
+.finale {
+    text-align: center;
+    padding: 85px 20px 75px;
+    background: #f4e7ed;
+    border-top: 1px dashed #d8bdca;
+}
+
+.finale h2 {
+    margin: 12px auto;
+}
+
+.finale > p:not(.eyebrow) {
+    color: #896d7d;
+}
+
+.finale-stars {
+    color: #bd829d;
+    letter-spacing: 7px;
+}
+
+.final-heart {
+    font-size: 42px;
+    color: #c16d95;
+    margin-top: 20px;
+}
+
+footer {
+    text-align: center;
+    padding: 22px;
+    color: #9e7c8e;
+    font: 18px "Caveat", cursive;
+    background: #fffaf3;
+}
+
+/* TABLET RESPONSIVE DESIGN */
+
+@media (max-width: 850px) {
+    .scrap-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .nav {
+        padding: 0 5%;
+    }
+
+    .navlinks {
+        gap: 13px;
+    }
+
+    .navlinks a {
+        font-size: 11px;
+    }
+}
+
+/* MOBILE RESPONSIVE DESIGN */
+
+@media (max-width: 560px) {
+    .nav {
+        height: auto;
+        min-height: 65px;
+        align-items: flex-start;
+        padding: 12px 5%;
+        gap: 7px;
+        flex-direction: column;
+    }
+
+    .navlinks {
+        width: 100%;
+        justify-content: space-between;
+    }
+
+    .hero {
+        margin: 25px 12px 50px;
+        min-height: 550px;
+        padding-top: 90px;
+    }
+
+    .sticker-star {
+        right: 5%;
+        top: 8%;
+        width: 65px;
+        height: 65px;
+    }
+
+    .sticker-flower {
+        left: 3%;
+        font-size: 50px;
+    }
+
+    .doodle-heart {
+        right: 5%;
+        bottom: 8%;
+    }
+
+    .section {
+        padding: 65px 6%;
+    }
+
+    .scrap-grid {
+        grid-template-columns: 1fr;
+        gap: 24px;
+        padding: 0 12px;
+    }
+
+    .scrap-card {
+        min-height: 205px;
+    }
+
+    .scrap-image {
+        height: 120px;
+    }
+
+    .envelope-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .envelope {
+        padding: 17px 10px;
+    }
+
+    .envelope b {
+        font-size: 16px;
+    }
+
+    .quote-page p {
+        font-size: 27px;
+    }
+
+    .letter-paper {
+        padding: 35px 25px;
+    }
+
+    .letter-stamp {
+        right: 18px;
+        bottom: 18px;
+        width: 60px;
+        height: 60px;
+        font-size: 10px;
+    }
+
+    .letter-paper p {
+        padding-right: 5px;
+    }
+
+    .boost-paper {
+        padding: 50px 18px;
+    }
+
+    .sticker-sun {
+        right: 5%;
+        top: 4%;
+        width: 48px;
+        height: 48px;
+    }
+}
